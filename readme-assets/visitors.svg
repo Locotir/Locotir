@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="28" viewBox="0 0 150 28" role="img" aria-label="visitors 266">
+  <rect width="150" height="28" rx="6" fill="#11150f"/>
+  <rect x="1" y="1" width="148" height="26" rx="5" fill="none" stroke="#e3ca8b" stroke-opacity=".45"/>
+  <text x="14" y="18" fill="#b9b09d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700">visitors</text>
+  <text x="106" y="18" fill="#e3ca8b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="800">266</text>
+</svg>

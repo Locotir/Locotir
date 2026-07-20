@@ -1,72 +1,68 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/7Vj7rgPO27LUFZUNgk/giphy.gif"  />
+  <a href="https://gzor.es">
+    <img src="./readme-assets/gzor-card.png" alt="Marcos - See things differently" width="820" />
+  </a>
 </div>
 
-###
+<h1 align="center">Marcos</h1>
+
+<h2 align="center">See things differently</h2>
+
+<p align="center">
+  PCs · Linux · Cybersecurity
+</p>
 
 <div align="center">
+  <a href="https://gzor.es" target="_blank">
+    <img src="./readme-assets/badge-gzor.svg" height="28" alt="gzor.es" />
+  </a>
   <a href="https://linkedin.com/in/marcos-garcia-z" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="./readme-assets/badge-linkedin.svg" height="28" alt="LinkedIn" />
   </a>
   <a href="https://www.paypal.me/locotir" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=PayPal&logo=paypal&label=&color=00457C&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="paypal logo"  />
+    <img src="./readme-assets/badge-paypal.svg" height="28" alt="PayPal" />
   </a>
 </div>
 
-###
-
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Locotir.Locotir&"  />
+  <img src="https://gzor.es/readme-visitors.php" height="28" alt="visitors" />
 </div>
 
-###
+<h3 align="left">About Me</h3>
 
-<h1 align="center">hey there 👋</h1>
+<p align="left">
+  I'm Marcos from Spain.<br><br>
+  I like PCs, Linux and cybersecurity.<br>
+  Me encanta perder la cabeza con ideas, problemas raros y soluciones hasta que algo hace click.<br>
+  Using Linux daily has also meant a lot of troubleshooting: logs, services, permissions, networking, drivers and patience.
+</p>
 
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm Locotir from Spain.<br><br>- 🔭 I’m working as an intern<br>- 📚 I'm currently learning and improving my knowledge of cybersecurity.<br>- ⚡ I invest my time in projects and Linux</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
+<h3 align="left">Language and tools</h3>
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
+  <img src="./readme-assets/icons/docker.svg" height="40" alt="docker logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="./readme-assets/icons/python.svg" height="40" alt="python logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img src="./readme-assets/icons/cplusplus.svg" height="40" alt="cplusplus logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
+  <img src="./readme-assets/icons/bash.svg" height="40" alt="bash logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img src="./readme-assets/icons/linux.svg" height="40" alt="linux logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="raspberrypi logo"  />
+  <img src="./readme-assets/icons/raspberrypi.svg" height="40" alt="raspberrypi logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="40" alt="ssh logo"  />
+  <img src="./readme-assets/icons/ssh.svg" height="40" alt="ssh logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+  <img src="./readme-assets/icons/vscode.svg" height="40" alt="vscode logo" />
 </div>
 
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
+<h3 align="left">Signal</h3>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Locotir&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="./readme-assets/stats.svg" width="760" alt="GitHub signal: 7 repos, 169 commits, C++ / Python / C" />
 </div>
 
-###
-
-<p align="left">"the quiter you become, the more you are able to hear"</p>
-
-###
+<p align="left">
+  "The quieter you become, the more you are able to hear."
+</p>

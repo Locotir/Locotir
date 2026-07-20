@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" role="img" aria-label="GitHub signal">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#11170f"/>
+      <stop offset="1" stop-color="#101417"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="170" rx="10" fill="url(#bg)"/>
+  <rect x="1" y="1" width="758" height="168" rx="9" fill="none" stroke="#e3ca8b" stroke-opacity=".18"/>
+  <text x="28" y="38" fill="#93c572" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="800">github signal</text>
+  <text x="28" y="74" fill="#f4f0e7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="800">7 repos</text>
+  <text x="212" y="74" fill="#f4f0e7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="800">169 commits</text>
+  <text x="454" y="74" fill="#f4f0e7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="800">C++ / Python / C</text>
+  <text x="28" y="118" fill="#b9b09d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">latest: C-LCRYPT</text>
+  <text x="28" y="144" fill="#7d776a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">static snapshot, no third-party badge service</text>
+</svg>
