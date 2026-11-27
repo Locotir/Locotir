@@ -1,15 +1,7 @@
-![Marcos García · Locotir](readme-assets/profile.svg)
+# Marcos Garcia
 
-I’m Marcos García, an independent developer in Spain. I build terminal tools and Linux software.
+I like hacking and thinking outside the box.
 
-## Selected projects
+![GitHub snapshot: 25-day longest streak (Nov 3–27, 2026), 21 stars across 9 public repos, and 2,068 contributions shown on my profile. The charts show the past year of activity and the most-starred repositories: nexo (9), C-LCRYPT (4), LCRYPT (3), and VltraSec (2).](readme-assets/github-activity.svg)
 
-### [Nexo](https://github.com/Locotir/nexo)
-
-A terminal coding agent written in Rust for long-running sessions. It keeps the full conversation on disk and selects what goes into the model’s context without replacing the original history with summaries.
-
-### [EnhanceOutput](https://github.com/Locotir/EnhanceOutput)
-
-A command-line tool that uses Ollama to make terminal output easier to read.
-
-[Website](https://gzor.es) · [LinkedIn](https://linkedin.com/in/marcos-garcia-z)
+[Contribution history](https://github.com/Locotir?tab=overview) · [Public repositories](https://github.com/Locotir?tab=repositories)
